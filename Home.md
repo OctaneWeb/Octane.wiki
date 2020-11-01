@@ -8,5 +8,4 @@ Here you will find guidelines and some tutorials related to Octane
 2. [Branch naming schemes](https://github.com/OctaneWeb/Octane/wiki/Branch-naming-scheme)
 
 # Tutorials
-
-
+1. [Making plugins for Octane](https://github.com/OctaneWeb/Octane/wiki/Making-plugins-for-Octane)
